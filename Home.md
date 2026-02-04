@@ -62,3 +62,26 @@ Objetivo 2
 
 ![WhatsApp Image 2026-02-04 at 12 26 34 AM (1)](https://github.com/user-attachments/assets/363cd5c7-aa7b-486e-8dbc-a7124061fc64)
 
+# Analisis de los dos programas
+
+1. ¿Que tan facil fue adivinar las contraseñas?
+
+Fue bastante complejo para adivinar **todas** las contraseñas en el primer objetivo, con el metodo construido solo fuimos capaces de encontrar 28 de los 29 hashes, sin embargo, para el segundo objetivo si fue relativamente sencillo, tal vez por usar conjuntos en vez de listas se redujo considerablemente el tiempo de ejecución
+
+2. ¿Cuánto tiempo tomó adivinar las contraseñas de rockyou.txt? ¿Cuál fue la diferencia de los tiempos del análisis de los 100 millones de registros y qué puedes concluir de este análisis?
+
+Para adivinar las contraseñas fueron 10 minutos, mientras que con los 100 millones de registros tardamos solo 44 segundos
+Puedo concluir que se tardo mas el primer algoritmo porque no encontraba uno de los hashes causando que terminara recorriendo todo el rockyou, mientras que con los 100 millones de registros solo comparaba hasta encontrar el hash del mayor numero random generado.
+
+3. ¿Qué particularidades tenían las contraseñas?
+
+Como el profesor habia mencionado empezaba la contraseña con alguna palabra del archivo rockyou seguido de un año entre 1995 y 2025 y finalmente un *
+
+4. ¿Qué recomendaciones darías para crear contraseñas más seguras?
+
+No usar palabras que esten en el rockyou y hacer combinaciones con mayusculas o simbolos.
+
+5. ¿Qué herramienta o herramientas estamos simulando con este desarrollo y que son capaces de realizar?
+
+Estamos simulando un ataque de diccionario que es capaz de encontrar con fuerza bruta algunos de los hashes de las contraseñas
+
