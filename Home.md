@@ -48,5 +48,17 @@ Objetivo 2
 
 ### Computador fabLab
 
+El computador del fablab tenía una versión de java no compatible con la versión LTS(25.0.2) por lo que el programa no se pudo ejecutar
+
+![WhatsApp Image 2026-02-04 at 9 52 17 AM](https://github.com/user-attachments/assets/7edc1798-207d-43f6-8687-7d5e79aff274)
+
 ### Computador antiguo
+
+Objetivo 1
+
+![WhatsApp Image 2026-02-04 at 12 37 36 AM](https://github.com/user-attachments/assets/a62bdeed-abf8-4827-9326-5da239562c58)
+
+Objetivo 2
+
+![WhatsApp Image 2026-02-04 at 12 26 34 AM (1)](https://github.com/user-attachments/assets/363cd5c7-aa7b-486e-8dbc-a7124061fc64)
 
